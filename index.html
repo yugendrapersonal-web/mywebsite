@@ -1,155 +1,262 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Professional Website</title>
+    <meta name="description" content="J Yugendra's personal portfolio website.">
+    <title>J Yugendra | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- Navigation Bar -->
-    <nav>
-        <h2 class="logo">MyWebsite</h2>
-
-        <ul>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a class="logo" href="#home">JY.</a>
+        
+<ul class="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
+
     </nav>
 
-    <!-- Home Section -->
-    <section id="home" class="hero">
-        <h1>Welcome to My Website</h1>
+    <!-- Home -->
+    <main>
+        <section id="home" class="hero">
+            <p class="intro">HELLO, I'M J YUGENDRA</p>
+            <h1>Building Ideas Into <span>Digital Experiences.</span></h1>
+            <h2>Software Developer &amp; AI Engineer</h2>
+            <p class="hero-description">
+                I am an engineering student passionate about software development,
+                artificial intelligence and innovative technologies. I enjoy
+                solving real-world problems and building useful digital solutions.
+            </p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn">Explore My Services</a>
+                <a href="#contact" class="btn-outline">Contact Me</a>
+            </div>
+        </section>
 
-        <p>
-            Learn, Create and Build Something Amazing.
-        </p>
+        <!-- About -->
+        
+<!-- About -->
+<section id="about" class="section about-section">
 
-        <a href="#about" class="btn">Explore More</a>
-        <br><br>
-
-<button onclick="welcomeUser()">
-    Welcome Message
-</button>
-
-<button onclick="changeColor()">
-    Change Background
-</button>
-    </section>
-
-    <!-- About Section -->
-    
-<!-- About Section -->
-<section id="about">
-
-    <h1>About Me</h1>
+    <div class="section-heading">
+        <p class="section-kicker">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+    </div>
 
     <div class="about-container">
 
         <div class="about-image">
-            <img src="images/profile.png"
-                 alt="My Profile">
+            <img src="images/profile.jpeg" alt="J Yugendra">
         </div>
 
         <div class="about-content">
 
-            <h2>Hello, I'm a Web Developer!</h2>
+            <h3>I'm J Yugendra</h3>
 
-            <p>
-                Welcome to my personal website.
-                I am passionate about technology,
-                web development and learning new skills.
-                I enjoy creating modern and attractive
-                websites.
+            <p class="about-role">
+                Engineering Student | Aspiring Software Developer & AI Engineer
+            </p>
+            <p class="about-education">
+                B.E. in Artificial Intelligence and Machine Learning (AIML)<br>
+                Bangalore Institute of Technology | 3rd Semester<br>
+                Expected Graduation: 2029
             </p>
 
-            <h3>My Skills</h3>
-
             <p>
-                HTML | CSS | JavaScript | Python
+                I am an enthusiastic engineering student passionate
+                about software development, artificial intelligence
+                and emerging technologies.
             </p>
 
+            <p>
+                I enjoy learning new technologies, developing
+                practical projects and finding innovative solutions
+                to real-world problems.
+            </p>
+
+            <a href="#contact" class="btn about-btn">
+                Let's Connect
+                
+            </a>
+            <a href="resume/J_Yugendra_Resume.pdf"
+   class="resume-btn"
+   download>
+   <i class="fas fa-download"></i>
+   Download Resume
+</a>
+
+        </div>
+    </div>
+</section>
+
+<!-- Technical Skills Section -->
+<section id="skills" class="section skills-section">
+
+    <div class="section-heading">
+        <p class="section-kicker">WHAT I KNOW</p>
+        <h2>Technical <span>Skills</span></h2>
+        <p class="section-subtitle">
+            Technologies and concepts I'm learning and working with.
+        </p>
+    </div>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>C Programming</h3>
+            <span>Beginner</span>
+        </div>
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <span>Beginner</span>
+        </div>
+
+        <div class="skill-card">
+            <h3>Java OOP</h3>
+            <span>Beginner</span>
+        </div>
+
+        <div class="skill-card">
+            <h3>Data Structures & Algorithms</h3>
+            <span>Beginner</span>
         </div>
 
     </div>
 
-</section>
-
-
-    <!-- Services Section -->
-
-<!-- Services Section -->
-<section id="services">
-
-    <h1>My Services</h1>
-
-    <div class="service-container">
-
-        <div class="service-card">
-            <h2>Web Development</h2>
-            <p>
-                I create modern and responsive websites
-                using HTML, CSS and JavaScript.
-            </p>
-        </div>
-
-        <div class="service-card">
-            <h2>UI/UX Design</h2>
-            <p>
-                I design attractive and user-friendly
-                website interfaces.
-            </p>
-        </div>
-
-        <div class="service-card">
-            <h2>AI & Technology</h2>
-            <p>
-                Exploring artificial intelligence
-                and modern technologies.
-            </p>
-        </div>
-
+    <div class="learning-card">
+        <h3>Currently Learning</h3>
+        <h4>Artificial Intelligence & Machine Learning</h4>
+        <p>
+            Exploring AI concepts, machine learning fundamentals
+            and emerging technologies.
+        </p>
+        <span>Learning</span>
     </div>
 
 </section>
 
-    <section id="services">
-        <h1>Our Services</h1>
-        <p>Web Development | Designing | Technology</p>
-    </section>
+<!-- Projects Section -->
+<section id="projects" class="section projects-section">
+
+    <div class="section-heading">
+        <p class="section-kicker">MY WORK</p>
+        <h2>My <span>Projects</span></h2>
+        <p class="section-subtitle">
+            Real-world problems I've worked on through technology.
+        </p>
+    </div>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <div class="project-number">01</div>
+            <h3>Smart Accident Detection System</h3>
+            <p>
+                A smart system designed to detect road accidents
+                and send emergency alerts to 108 ambulance services,
+                parents and registered emergency contacts.
+            </p>
+            <p><strong>Technologies:</strong> Python, ESP32, GPS, Sensors</p>
+            <span class="project-status">Completed</span>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">02</div>
+            <h3>Lost and Found Application</h3>
+            <p>
+                An application developed to help users report
+                lost belongings and connect people who have
+                lost or found items.
+            </p>
+            <p><strong>Technologies:</strong> Python, JSON, Tkinter</p>
+            <span class="project-status">Completed</span>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">03</div>
+            <h3>Hospital Billing System</h3>
+            <p>
+                A Java-based application designed to manage
+                hospital billing operations and simplify
+                the billing process.
+            </p>
+            <p><strong>Technology:</strong> Java</p>
+            <span class="project-status">Completed</span>
+        </div>
+
+    </div>
+</section>
 
 
-<!-- Contact Section -->
-<section id="contact">
 
-    <h1>Contact Me</h1>
+        <!-- Services -->
+        <section id="services" class="section">
+            <div class="section-heading">
+                <p class="section-kicker">WHAT I'M INTERESTED IN</p>
+                <h2>My <span>Services</span></h2>
+                <p class="section-subtitle">Areas I enjoy learning, exploring and building in.</p>
+            </div>
+            <div class="service-container">
+                <article class="service-card">
+                    <div class="card-number">01</div>
+                    <h3>Web Development</h3>
+                    <p>Building clean, responsive and user-friendly websites with modern web technologies.</p>
+                </article>
+                <article class="service-card">
+                    <div class="card-number">02</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Exploring simple, attractive interfaces that make websites easy to use.</p>
+                </article>
+                <article class="service-card">
+                    <div class="card-number">03</div>
+                    <h3>AI &amp; Technology</h3>
+                    <p>Learning about artificial intelligence and applying technology to practical problems.</p>
+                </article>
+            </div>
+        </section>
 
-    <p>Have a question? Send me a message!</p>
+    
+                <!-- Contact -->
+<section id="contact" class="section contact-section">
+    <div class="section-heading">
+        <p class="section-kicker">HAVE A PROJECT OR QUESTION?</p>
+        <h2>Get In <span>Touch</span></h2>
+        <p class="section-subtitle">I'd be happy to hear from you.</p>
+    </div>
 
-    <form id="contactForm">
+    <form id="contactForm"
+          action="https://formsubmit.co/yugendrapersonal@gmail.com"
+          method="POST">
 
-        <input type="text"
-               id="name"
-               placeholder="Your Name"
-               required>
+        <input type="text" id="name" name="name"
+               placeholder="Your Name" required>
 
-        <input type="email"
-               id="email"
-               placeholder="Your Email"
-               required>
+        <input type="email" id="email" name="email"
+               placeholder="Your Email" required>
 
-        <textarea id="message"
-                  placeholder="Your Message"
-                  required></textarea>
+        <textarea id="message" name="message"
+                  placeholder="Your Message" required></textarea>
+
+        <input type="hidden" name="_subject"
+               value="New Portfolio Contact Message">
 
         <button type="submit">Send Message</button>
-
     </form>
-
 </section>
 
+    <footer class="footer">
+        <p>© <span id="year"></span> J Yugendra. Built with passion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
